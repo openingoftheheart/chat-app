@@ -1,0 +1,283 @@
+  html {font-size: 16px;}
+   
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    p {
+        font-size: 12px;
+    }
+
+    body {
+        background-color:hsl(270, 20%, 96%);
+        font-family: "rubik";
+    }
+   
+    .container {
+        max-width: 1500px;
+        min-height: 700px;
+        margin: 50px auto;
+        display: grid;
+        grid-template-columns: 300px 100px 300px 400px 400px;
+        grid-template-rows: 50px 50px 400px 100px 100px;
+    }
+   
+    .purple-background {
+        background-image: linear-gradient(hsl(293, 100%, 63%), hsl(264, 100%, 61%));
+        grid-column: 1 / span 2;
+        grid-row: 1 / span 4;
+        border-bottom-right-radius: 200px;
+        border-bottom-left-radius: 250px;
+    }
+   
+    .phone {
+        border: 2px solid white;
+        background-color: white;
+        border-radius: 25px;
+        width: 300px;
+        min-height: 620px;
+        grid-column: 2 / span 2;
+        grid-row: 2 / span 2;
+    }
+
+    .screen {
+        height: 600px;
+        background-color: hsl(270, 20%, 96%);
+        border-radius: 25px;
+        margin: 8px;
+    }
+
+    .speaker {
+        background-color: white;
+        width: 150px;
+        height: 18px;
+        margin: 0 auto;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+
+    .top-bar {
+        background-image: linear-gradient(hsl(293, 100%, 63%) , hsl(264, 100%, 61%));
+        border-top-left-radius: 20px;
+        border-top-right-radius: 20px;
+        border-bottom-left-radius: 10px;
+        border-bottom-right-radius: 10px;
+        height: 80px;
+        margin-bottom: 7px;
+    }
+
+    .top-bar-details {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        color: white;
+        margin-top: 10px;
+    }
+
+    .top-bar-left {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .top-bar-left i {margin-right: 5px;}
+   
+    .top-bar-right i {margin-left: 70px;}
+ 
+    .profile-pic img {
+        width: 30px;
+        height: 30px;
+        border: 1px solid white;
+        border-radius: 50%;
+        margin-right: 8px;
+
+    }
+   
+    .left-chat {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: flex-start;
+  }
+
+    .left-chat-bubble {
+        width: 190px;
+        background-color:hsla(276, 55%, 52%, 0.2);
+        margin: 6px;
+        padding: 11px;
+        border-radius: 15px;
+    }
+
+    .left-chat p {
+        color: hsl(276, 55%, 52%);
+    }
+
+    .right-chat {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        align-items: flex-end;
+  }
+ 
+    .right-chat-bubble {
+        max-width: 190px;
+        background-color: white;
+        margin: 6px;
+        padding: 11px;
+        border-radius: 15px;
+    }
+
+    .right-chat p {
+        color: hsl(270, 7%, 64%);
+    }
+
+    .chat-images {
+        display: flex;
+        gap: 5px;
+        margin-right: 7px;
+    }
+
+    .right-chat img {
+        width: 40px;
+        height: 40px;
+        border-radius: 5px;
+        margin-top: 7px;
+        margin-right: 7px;
+    }
+   
+    .price-chat-bubble {
+        width: 190px;
+        background-image:linear-gradient(hsl(293, 100%, 63%), hsl(264, 100%, 61%));
+        margin: 6px;
+        padding: 11px;
+        border-radius: 15px;
+
+
+    }
+
+    .price-options p {
+        color: white;
+    }
+
+    .price-options i {
+        color: hsl(289, 100%, 72%);
+        margin-right: 5px;
+       
+    }
+
+    .price1 {margin-left: 35px; font-weight: 600;}
+
+    .price2 {margin-left: 55px; font-weight: 600}
+
+    .message-bubble {
+        background-color: white;
+        border: 1px solid lightgrey;
+        margin: 7px;
+        padding: 7px;
+        border-radius: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .message-bubble p {
+        color: hsl(206, 6%, 79%);
+    }
+
+    .send-icon {
+        color: white;
+        background-color: hsl(271, 36%, 24%);
+        width: 25px;
+        height: 25px;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .booking {
+        width: 400px;
+        height: 400px;
+        grid-column: 4;
+        grid-row: 3;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    .booking h3 {
+        font-size: 40px;
+        line-height: 1.5;
+        color: hsl(271, 36%, 24%);
+        margin-bottom: 15px;
+    }
+   
+    .booking p {
+        font-size: 16px;
+        line-height: 1.5;
+        color: hsl(270, 7%, 64%);
+    }
+
+    .lilac-background {
+        background-color: hsla(276, 100%, 81%, 0.2);
+        grid-column: 5;
+        grid-row: 3 / span 3;
+        border-top-left-radius: 250px;
+        border-top-right-radius: 250px;
+    }
+   
+    .attribution { font-size: 0.6875rem; text-align: center; margin-top: 50px;}
+    .attribution a { color: hsl(228, 45%, 44%); }
+
+    @media (max-width: 1512px) {
+      .container {
+        max-width: 1400px;
+        margin: 0;
+        grid-template-columns: 250px 100px 200px 400px 350px; 
+      }
+
+      .booking {
+        margin-left: 2em;
+      }
+    }
+
+    @media (max-width: 768px) {
+    .container {
+      display: flex;
+      flex-direction: column;
+      display: grid;
+      grid-template-columns: 160px 160px 160px 160px;
+      grid-template-rows: 100px 400px 200px 400px;
+    }
+
+    .purple-background {
+      background-image: linear-gradient(hsl(293, 100%, 63%),hsl(264, 100%, 61%));
+      width: 250px;
+      height: 500px;
+      border-bottom-left-radius: 0px;
+    }
+
+    .lilac-background {
+    display: none;
+  }
+
+    .phone {
+      grid-column: 2 / span 2;
+    }
+    .booking {
+      width: 320px;
+      margin: 0;
+      text-align: center;
+      grid-column: 2 / span 2;
+      grid-row: 4;
+    }
+    }
+
+
+
+
+
+
+
